@@ -14,7 +14,7 @@ Each change has one entry. Its commits start with its ID, for example `C-001: â€
 A clean merge only means no customization collided with upstream. New or reworded upstream text can still break these rules. Every file on `main` must follow them, including files upstream adds later. Each active entry's Intent is one of them: `Touches:` lists the files the entry edited, but the Intent applies to every file.
 
 - **P-1** Arena defaults to two runners. Eval and no-prose use one trial per condition. Apply the economy policy before delegation and obtain approval for wider runs.
-- **P-2** Codex and Pi share three entry points. Keep supporting text in docs, with working links and a host-specific adapter for dispatch and evidence.
+- **P-2** Codex and Pi share the full Cursor catalog. Keep supporting text in docs and preserve explicit invocation for opt-in workflows, with working links and a host-specific adapter for dispatch and evidence.
 - **P-3** Statechart runs only on trusted inputs. Keep its tools and fixtures faithful to upstream and preserve the executable launcher.
 
 
