@@ -6,3 +6,10 @@
 - **`main`** is `upstream` plus the changes in `CUSTOMIZATIONS.md`. Install this branch.
 
 See the upstream project for its license.
+
+## Codex and Pi
+
+Install the audited release under `~/.agents/skills/pstack/` with the `skills/` and
+`docs/` directories together. Use `$arena`, `$no-prose` and `$statechart` in Codex,
+or `/skill:arena`, `/skill:no-prose` and `/skill:statechart` in Pi.
+See [economy](docs/economy.md), [Codex](docs/codex.md) and [Pi](docs/pi.md).
